@@ -13,8 +13,8 @@
 WidgetTerminal terminal(V2); // Blynk uygulamasında Terminal widget'ı V2'ye bağlı olmalı
 
 char auth[] = "sRLpaeXnlpmDWbK2O3sOYbGqzfEdCt0L";
-char ssid[] = "Kobastar_ARGE";
-char pass[] = "47805224";
+char ssid[] = "KENDİNE GÖRE DOLDUR";
+char pass[] = "KENDİNE GÖRE DOLDUR";
 
 #define LED_PIN D0
 
